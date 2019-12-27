@@ -3,25 +3,26 @@ The Noter consists of two sections. The ChatScripts section at the top and the N
 # ChatScripts
 Consists entirely of buttons that copy text to the clipboard. The Copied text is shown below the ChatScripts Section in the preview pain
 
-All ChatScript buttons are defined in Responses.json stored in /Javascript/JSON/. This file is basically just a large array of javascript objects
-Each object consists of a
-### groupName
+All ChatScript buttons are defined in _Responses.json_ stored in _/Javascript/JSON/_. This file is basically just a large array of javascript objects
+Each object consists of a groupName, subGroup, and an array of button objects.
+**groupName**
 the first dropdown in the chatScript section on the left. 
-### subGroup 
+**subGroup** 
 the second dropdown that is hidden by default on the right side of the screen. It is made visible after selecting a group option
-### buttons
-buttons is an array of button objects and are arranged in rows of three. This behavior is defined in the chatScripts.class.js 
-Each button object consists of a 
-### name
+**buttons**
+Buttons consists of an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_ 
+###Button Objects
+Each button object consists of a name, action, value and response.
+**name**
 The id of the button
-### action
-this is the function called when clicked. It is going to be copyit() by default which just copies the response field to the clipboard
-### value 
-the text displayed on top of the button
-### response
-text that is copied to the clipboard
+**action**
+This is the function called when clicked. It is going to be **copyit()** by default which just copies the response field to the clipboard
+**value**
+Text displayed on top of the button
+**response**
+Text that is copied to the clipboard
 
-To add a new menu in the chatscripts option just add to the response array(stored in /javascript/json/response.json), by adding a comma and the response object below before the closing bracket ']'
+To add a new menu in the chatscripts option just add to the response array(stored in _/javascript/json/response.json_), by adding a comma and the response object below before the closing bracket ']'
 <pre>
 {  
   "groupName": "myNewGroup",  
@@ -43,6 +44,8 @@ To add a new menu in the chatscripts option just add to the response array(store
             ]  
 }  
 </pre>
+
+***
 
 # Noter Buttons
 These are multi-purpose buttons that are defined in the buttons.json file stored in /javascript/json/. Unlike the chatScripts buttons, these do not have to be buttons designed to copy text to the clipboard. They can create a form or table in a new bootstrap tab or open a webpage in a new browser tab or pop up window. 
