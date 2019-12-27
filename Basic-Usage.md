@@ -163,11 +163,15 @@ This consists of an array of objects with a property_name and property_value whi
    </tr>
 </table>
 
+Gallery.build(imageList, galleryName, cols=3, id, height = 100, width = 100)
+This function creates a new tab with a group of images arranged in 3 columns.
+
 Any Static Method
 In the sample code, I created a javascript class called macAddressLookup stored in /javascript/classes/ that has the sole purpose of searching a macAddress object for the value of a macAddress to identify the manufacturer of the network card. In this class, there is a static method called buildForm that creates a new bootstrap tab and builds a form with an input box and a button that calls macAddressLookup.lookupMacAddress(). 
 
 action": "macAddressLookup.buildForm()",
-###
+### classType
+defines the class of the button for the purposes of css. If copyit() is called, the class must be "copy" or it will not copy the value of response to the clipboard. 
 ### value 
 the text displayed on top of the button
 ### response
