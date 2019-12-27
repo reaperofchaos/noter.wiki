@@ -48,7 +48,7 @@ copies the value of response to the clipboard
   of the email. 
   All email forms are defined in the file _emails.json_ stored in _/javascript/json/_.
 
-* **MiscTools.openTab(&quot;https://google.com/cm&quot;)**
+* **MiscTools.openTab(&quot;https://google.com&quot;)**
   This function opens google.com in a new chrome tab
 
 * **MiscTools.popitup(&quot;https://mozilla.com&quot;)**
