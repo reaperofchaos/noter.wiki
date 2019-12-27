@@ -1,1 +1,1 @@
-Welcome to the noter wiki!
+The noter is a set of javascript classes to build a front end application that enables text to be copied to the clipboard, stores links, and provides means of displaying and searching information stored in json objects.
