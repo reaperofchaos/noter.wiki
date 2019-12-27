@@ -1,4 +1,4 @@
-The noter is a front end application that organizes buttons that can be used to enables text to be copied to the clipboard, stores links, and provides means of displaying and searching information stored in json objects.
+The noter is a front end application that organizes buttons that can be used to copy to the clipboard, stores links, and provides means of displaying and searching information stored in json objects.
 
 
 Future Goals: 
