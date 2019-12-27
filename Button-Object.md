@@ -3,15 +3,19 @@
 Each button object consists of a name, action, value and response.
 
 * **name**
+
   The id of the button
 
 * **action**
-  This is the function called when clicked. On the chatScripts.json file, the default action is copyit(). 
+
+  This is the function called when clicked. In the _response.json_ file, the default action is copyit(). 
 
 * **value**
+
   Text displayed on top of the button
 
 * **response**
+
   Text that is copied to the clipboard
 
 
@@ -22,32 +26,32 @@ Each button object consists of a name, action, value and response.
   This function looks to the button json field where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is empty 
   or equal to "". It then creates a div with buttons found in the buttonsArray for that Buttons object.
 
-* **"NoterCategory.getLevel3Buttons(\"nameOfSubGroup\", \"nameOfSubGroup2\")"**
+* **NoterCategory.getLevel3Buttons(\"nameOfSubGroup\", \"nameOfSubGroup2\")**
 
-  This function looks to the buttons object where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is equal to 
-  "nameOfSubGroup2" It then creates a div with buttons found in the buttonsArray for that Buttons object.
+  This function looks to the buttons object where the **subGroup** is equal to "nameOfSubGroup" and the **subGroup2** is 
+  equal to "nameOfSubGroup2" It then creates a div with buttons found in the buttons array for that **Button** object.
 
 * **copyit()**
 
 copies the value of response to the clipboard
 
-* **"NewForm.buildForm(\"nameOfForm\", \"className\")"**
+* **NewForm.buildForm(\"nameOfForm\", \"className\")**
 
   This function creates a new bootstrap tab and builds a form using the form object stored in 
   _/javascript/json/forms.json_ and the form has a button that calls a static method in a class.
 
 <a href="https://github.com/reaperofchaos/noter/wiki/Forms-Object">Form Object Documentation</a> 
 
-* **"Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")",**
-  A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a 
-  **copyit **function. One response is the body of the email that copied. The second copy button copies the subject line 
-  of the email.
+* **Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")**
+  A very similar function to the **newForm.buildForm** function, but unlike **newForm**, it creates two buttons that call 
+  a **copyit **function. One response is the body of the email that copied. The second copy button copies the subject line 
+  of the email. 
   All email forms are defined in the file _emails.json_ stored in _/javascript/json/_.
 
-* **"MiscTools.openTab(&quot;https://google.com/cm&quot;)" **
+* **MiscTools.openTab(&quot;https://google.com/cm&quot;)**
   This function opens google.com in a new chrome tab
 
-* **"MiscTools.popitup(&quot;https://mozilla.com&quot;)"**
+* **MiscTools.popitup(&quot;https://mozilla.com&quot;)**
   This function opens mozilla.com in a popup window
 
 * **Table.create_table(variableNameofTableObject)**
