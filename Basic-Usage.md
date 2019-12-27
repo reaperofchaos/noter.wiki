@@ -23,23 +23,23 @@ text that is copied to the clipboard
 
 To add a new menu in the chatscripts option just add to the response array, by adding a comma before the closing bracket ']'
 `
-{<br/>
-  "groupName": "myNewGroup",<br/>
-  "subGroup": "" // left empty if you do not want a subGroup<br/>
-  "buttons": [<br/>
-               {<br/>
-                "name": "myFirstButtonName",
-                "action": "copyIt()",
-                "value": "myFirstButtonName",
-                "response": "The text I want to copy"
-               },
-               {
-                "name": "mySecondButtonName",
-                "action": "copyIt()",
-                "value": "mySecondButtonName",
-                "response": "The second text I want to copy"
-               },
-               ... and so on
-            ]
-}
+{  
+  "groupName": "myNewGroup",  
+  "subGroup": "" // left empty if you do not want a subGroup  
+  "buttons": [  
+               {  
+                "name": "myFirstButtonName",  
+                "action": "copyIt()",  
+                "value": "myFirstButtonName",  
+                "response": "The text I want to copy"  
+               },  
+               {  
+                "name": "mySecondButtonName",  
+                "action": "copyIt()",  
+                "value": "mySecondButtonName",  
+                "response": "The second text I want to copy"  
+               },  
+               ... and so on  
+            ]  
+}  
 `
