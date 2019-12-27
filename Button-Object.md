@@ -40,7 +40,7 @@ copies the value of response to the clipboard
   This function creates a new bootstrap tab and builds a form using the form object stored in 
   _/javascript/json/forms.json_ and the form has a button that calls a static method in a class.
 
-<a href="https://github.com/reaperofchaos/noter/wiki/Forms-Object">Form Object Documentation</a> 
+  <a href="https://github.com/reaperofchaos/noter/wiki/Forms-Object">Form Object Documentation</a> 
 
 * **Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")**
   A very similar function to the **newForm.buildForm** function, but unlike **newForm**, it creates two buttons that call 
@@ -56,11 +56,12 @@ copies the value of response to the clipboard
 
 * **Table.create_table(variableNameofTableObject)**
   Creates a table using a table object. Usually stored in a _.json_ file in _/javascript/json/ _folder. 
-<a href="https://github.com/reaperofchaos/noter/wiki/Table-Object">Table Object Documentation</a>
+   
+   <a href="https://github.com/reaperofchaos/noter/wiki/Table-Object">Table Object Documentation</a>
 
 * **Gallery.build(imageList, galleryName, cols=3, id, height = 100, width = 100)**
 
-<a href="https://github.com/reaperofchaos/noter/wiki/Gallery-Object">Gallery Object</a>
+  <a href="https://github.com/reaperofchaos/noter/wiki/Gallery-Object">Gallery Object</a>
 
   This function creates a new tab with a group of images arranged in 3 columns.
 
@@ -77,4 +78,4 @@ defines the class of the button for the purposes of css. If copyit() is called, 
 the text displayed on top of the button
 
 **response**
-text that is copied to the clipboard
+The text that is copied to the clipboard
