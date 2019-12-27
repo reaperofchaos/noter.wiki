@@ -1,6 +1,8 @@
 ### Overview of Forms.json object
 The Forms.json object is an array of objects named _formList_. Each form object consists of
 
+![Forms UML](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/Form.png)
+
 **name**
 
 This is the name of the form and what is searched for using **NewForm.createForm("formName", "onClickFunctionClass")**
