@@ -65,20 +65,3 @@ buttons is an array of button objects and are arranged in rows of three. This be
 
 [Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
  
-
-
-
-**"Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")",**
-A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a copyit function. One response is the body of the email that copied. The second copy button copies the subject line of the email.
-All email forms are defined in the file emails.json stored in /javascript/json/.
-
-**"MiscTools.openTab(&quot;https://google.com/cm&quot;)" **
-This function opens google.com in a new chrome tab
-
-**"MiscTools.popitup(&quot;https://mozilla.com&quot;)"**
-this function opens mozilla.com in a popup window
-
-**Table.create_table(variableNameofTableObject)**
-This function reads a table object named "variableNameofTableObject" and creates a new bootstrap tab with a table 
-
-
