@@ -1,5 +1,5 @@
 # Table Object
-All Table objects consist of the following properties name, and row objects each with a property_name and property_value.
+All Table objects consist of the following properties name, and rows, which is an array of row objects each with a property_name and property_value.
 
 ### name
 This is the name of the table and it is stored in the table's id attribute
