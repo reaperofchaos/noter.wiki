@@ -1,4 +1,4 @@
-#Table Object
+# Table Object
 All Table objects consist of the following properties name, and row objects each with a property_name and property_value.
 
 ### name
