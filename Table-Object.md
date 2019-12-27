@@ -2,7 +2,7 @@
 Table objects consist of the following properties name, and rows, which is an array of row objects each with a property_name and property_value.
 
 
-![Table UML](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/Table.png)
+![Table UML](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/Table.png)
 
 ### name
 This is the name of the table and it is stored in the table's id attribute
