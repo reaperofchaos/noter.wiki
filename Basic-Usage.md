@@ -66,36 +66,7 @@ buttons is an array of button objects and are arranged in rows of three. This be
 [Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
  
 
-###Overview of Forms.json object
-The Forms.json object is an array of objects named formList. Each form object consists of
-### name
-This is the name of the form and what is searched for using NewForm.createForm("formName", "onClickFunctionClass")
-### variables
-These are the building blocks of the form stored in brackets like an array. Every variable is found in the formVariables.js file stored under /javascript/. Each formVariable returns a string of html code that can be easily inserted into the form. By default all form elements have line breaks after a certain number of columns defined in colCount. However, this behavior can be overriden by including multiple brackets
-<pre>
-"variables": [[button1, button2], [button3], [button4, button5]],
-"colTotal": 1
-</pre>
-creates a form with 2 buttons followed by a line with one button followed by another line with two buttons
-<pre>
-"variables": [button1,button2, button3, button4, button5],
-"colTotal": 1
-</pre>
-### functionName
-This is the name of the function without any parameters stored in the class called as the second parameter of the buildForm object. It cannot contain any parentheses or parameters
-<pre>
-"functionName": "upsTracking"
-</pre>
-not 
-<pre>
-"functionName": "upsTracking()"
-</pre>
-### displayName
-This is the name of the form listed above the preview field of the form. 
-### colTotal
-number of buttons before  a new line break is inserted
-### preview
-boolean value (true or false) that determines if the preview field should be displayed or not
+
 
 **"Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")",**
 A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a copyit function. One response is the body of the email that copied. The second copy button copies the subject line of the email.
@@ -109,50 +80,5 @@ this function opens mozilla.com in a popup window
 
 **Table.create_table(variableNameofTableObject)**
 This function reads a table object named "variableNameofTableObject" and creates a new bootstrap tab with a table 
-All Table objects consist of the following properties
-### name
-This is the name of the table and it is stored in the table's id attribute
-### rows
-This consists of an array of objects with a property_name and property_value which are stored in the first and second cell of the table row respectively
-<pre>
-"name": "myTableOfContents"
-"rows": [
-         {
-          "property_name": "Chapter 1",
-          "property_value": "The beginning"
-         },
-         {
-          "property_name": "Chapter 2",
-          "property_value": "The saga continues"
-         },
-         {
-          "property_name": "Chapter 3",
-          "property_value": "The beginning of the end"
-         },
-         {
-          "property_name": "Chapter 4",
-          "property_value": "This is the end"
-         }
-       ]  
- }
- </pre>
- <table>
-  <tr>
-      <td>Chapter 1</td>
-      <td>The Beginning</td>
-   </tr>
-   <tr>
-      <td>Chapter 2</td>
-      <td>The Saga Continues</td>
-   </tr>
-   <tr>
-      <td>Chapter 3</td>
-      <td>The Beginning of the End</td>
-   </tr>
-   <tr>
-      <td>Chapter 4</td>
-      <td>The End</td>
-   </tr>
-</table>
 
 
