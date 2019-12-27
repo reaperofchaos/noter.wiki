@@ -6,10 +6,60 @@ Each button object consists of a name, action, value and response.
 The id of the button
 
 **action**
-This is the function called when clicked. It is going to be **copyit()** by default which just copies the response field to the clipboard
+This is the function called when clicked. On the chatScripts.json file, the default action is copyit(). 
 
 **value**
 Text displayed on top of the button
 
 **response**
 Text that is copied to the clipboard
+
+
+## Common actions
+
+**NoterCategory.getLevel2Buttons(\"nameOfSubGroup\")** 
+
+this function looks to the button json field where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is empty or equal to "". It then creates a div with buttons found in the buttonsArray for that Buttons object.
+
+**"NoterCategory.getLevel3Buttons(\"nameOfSubGroup\", \"nameOfSubGroup2\")"**
+
+this function looks to the buttons object where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is equal to "nameOfSubGroup2" It then creates a div with buttons found in the buttonsArray for that Buttons object.
+
+**copyit()**
+
+copies the value of response to the clipboard
+
+**"NewForm.buildForm(\"nameOfForm\", \"nameOfClassWithFunctionCalled\")"**
+
+This function creates a new bootstrap and builds a form using the form object stored in /javascript/json/forms.json and the form has a button that calls a static method of some sort in the class "nameOfClassWithFunctionCalled". 
+
+**"Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")",**
+A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a copyit function. One response is the body of the email that copied. The second copy button copies the subject line of the email.
+All email forms are defined in the file emails.json stored in /javascript/json/.
+
+**"MiscTools.openTab(&quot;https://google.com/cm&quot;)" **
+This function opens google.com in a new chrome tab
+
+**"MiscTools.popitup(&quot;https://mozilla.com&quot;)"**
+this function opens mozilla.com in a popup window
+
+**Table.create_table(variableNameofTableObject)**
+
+**Gallery.build(imageList, galleryName, cols=3, id, height = 100, width = 100)**
+
+This function creates a new tab with a group of images arranged in 3 columns.
+
+**Any Static Method**
+
+In the sample code, I created a javascript class called macAddressLookup stored in /javascript/classes/ that has the sole purpose of searching a macAddress object for the value of a macAddress to identify the manufacturer of the network card. In this class, there is a static method called buildForm that creates a new bootstrap tab and builds a form with an input box and a button that calls macAddressLookup.lookupMacAddress(). 
+<pre>
+action": "macAddressLookup.buildForm()"
+</pre>
+**classType**
+defines the class of the button for the purposes of css. If copyit() is called, the class must be "copy" or it will not copy the value of response to the clipboard. 
+
+**value**
+the text displayed on top of the button
+
+**response**
+text that is copied to the clipboard
