@@ -15,7 +15,7 @@ Each button object consists of a
 ### name
 The id of the button
 ### action
-this is the function called when clicked. It is going to be copyIt() by default which just copies the response field to the clipboard
+this is the function called when clicked. It is going to be copyit() by default which just copies the response field to the clipboard
 ### value 
 the text displayed on top of the button
 ### response
@@ -29,13 +29,13 @@ To add a new menu in the chatscripts option just add to the response array(store
   "buttons": [  
                {  
                 "name": "myFirstButtonName",  
-                "action": "copyIt()",  
+                "action": "copyit()",  
                 "value": "myFirstButtonName",  
                 "response": "The text I want to copy"  
                },  
                {  
                 "name": "mySecondButtonName",  
-                "action": "copyIt()",  
+                "action": "copyit()",  
                 "value": "mySecondButtonName",  
                 "response": "The second text I want to copy"  
                },  
@@ -43,3 +43,90 @@ To add a new menu in the chatscripts option just add to the response array(store
             ]  
 }  
 </pre>
+
+# Noter Buttons
+These are multi-purpose buttons that are defined in the buttons.json file stored in /javascript/json/. Unlike the chatScripts buttons, these do not have to be buttons designed to copy text to the clipboard. They can create a form or table in a new bootstrap tab or open a webpage in a new browser tab or pop up window. 
+
+Buttons.json consists of the buttons array, which consists of an array of objects similar to the response.json
+Each object consists of a
+### groupName
+the top level hierarchy of buttons. It is the name displayed next to a radio button that opens up show buttons below it. 
+### subGroup 
+the second level of buttons. It consists of buttons that can either open up to the lowest level of hierarchy or call any function or static method
+### subGroup2
+the bottom level of buttons. These buttons can only call functions or static methods. No lower levels of buttons can be created
+### type
+A mostly unused feature at this time. By default it is labelled "radioButton". The intention of this button is to override the default buttonGroup creation and set up a form instead of a group of buttons that could be used to create a search box  in the noterButton section instead of a new bootstrap tab. 
+
+### buttons
+buttons is an array of button objects and are arranged in rows of three. This behavior is defined in the chatScripts.class.js 
+Each button object consists of a 
+### name
+The id of the button
+### action
+this is the function called when clicked. 
+Common actions
+NoterCategory.getLevel2Buttons(\"nameOfSubGroup\") 
+this function looks to the button json field where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is empty or equal to "". It then creates a div with buttons found in the buttonsArray for that Buttons object.
+"NoterCategory.getLevel3Buttons(\"nameOfSubGroup\", \"nameOfSubGroup2\")"
+this function looks to the buttons object where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is equal to "nameOfSubGroup2" It then creates a div with buttons found in the buttonsArray for that Buttons object.
+copyit()
+copies the value of response to the clipboard
+"NewForm.buildForm(\"nameOfForm\", \"nameOfClassWithFunctionCalled\")"
+This function creates a new bootstrap and builds a form using the form object stored in /javascript/json/forms.json and the form has a button that calls a static method of some sort in the class "nameOfClassWithFunctionCalled". 
+###Overview of Forms.json object
+The Forms.json object is an array of objects named formList. Each form object consists of
+### name
+This is the name of the form and what is searched for using NewForm.createForm("formName", "onClickFunctionClass")
+### variables
+These are the building blocks of the form stored in brackets like an array. Every variable is found in the formVariables.js file stored under /javascript/. Each formVariable returns a string of html code that can be easily inserted into the form. By default all form elements have line breaks after a certain number of columns defined in colCount. However, this behavior can be overriden by including multiple brackets
+<pre>
+"variables": [[button1, button2], [button3], [button4, button5]],
+"colTotal": 1
+</pre>
+creates a form with 2 buttons followed by a line with one button followed by another line with two buttons
+<pre>
+"variables": [button1,button2, button3, button4, button5],
+"colTotal": 1
+</pre>
+### functionName
+This is the name of the function without any parameters stored in the class called as the second parameter of the buildForm object. It cannot contain any parentheses or parameters
+<pre>
+"functionName": "upsTracking"
+</pre>
+not 
+<pre>
+"functionName": "upsTracking()"
+</pre>
+### displayName
+This is the name of the form listed above the preview field of the form. 
+### colTotal
+number of buttons before  a new line break is inserted
+### preview
+boolean value (true or false) that determines if the preview field should be displayed or not
+
+"Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")",
+A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a copyit function. One response is the body of the email that copied. The second copy button copies the subject line of the email.
+All email forms are defined in the file emails.json stored in /javascript/json/.
+
+"MiscTools.openTab(&quot;https://google.com/cm&quot;)" 
+This function opens google.com in a new chrome tab
+
+"MiscTools.popitup(&quot;https://mozilla.com&quot;)"
+this function opens mozilla.com in a popup window
+
+Table.create_table(variableNameofTableObject)
+This function reads a table object named "variableNameofTableOBject" and creates a new bootstrap tab with a table 
+All Table objects consist of the following properties
+
+
+Any Static Method
+In the sample code, I created a javascript class called macAddressLookup stored in /javascript/classes/ that has the sole purpose of searching a macAddress object for the value of a macAddress to identify the manufacturer of the network card. In this class, there is a static method called buildForm that creates a new bootstrap tab and builds a form with an input box and a button that calls macAddressLookup.lookupMacAddress(). 
+
+action": "macAddressLookup.buildForm()",
+###
+### value 
+the text displayed on top of the button
+### response
+text that is copied to the clipboard
+
