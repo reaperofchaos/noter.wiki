@@ -14,21 +14,7 @@ the second dropdown that is hidden by default on the right side of the screen. I
 
 **buttons**
 Buttons consists of an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_ 
-
-###Button Objects
-Each button object consists of a name, action, value and response.
-
-**name**
-The id of the button
-
-**action**
-This is the function called when clicked. It is going to be **copyit()** by default which just copies the response field to the clipboard
-
-**value**
-Text displayed on top of the button
-
-**response**
-Text that is copied to the clipboard
+[Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
 
 To add a new menu in the chatscripts option just add to the response array(stored in _/javascript/json/response.json_), by adding a comma and the response object below before the closing bracket ']'
 
@@ -62,35 +48,24 @@ These are multi-purpose buttons that are defined in the _buttons.json_ file stor
 _Buttons.json_ consists of the buttons array, which consists of an array of objects similar to the _response.json_
 Each object consists of a groupName, subGroup, subGroup2, type, and buttons array. 
 
-**groupName**
+**groupName**  
 the top level hierarchy of buttons. It is the name displayed next to a radio button that opens up show buttons below it. 
 
-**subGroup **
+**subGroup**  
 the second level of buttons. It consists of buttons that can either open up to the lowest level of hierarchy or call any function or static method
 
-**subGroup2**
+**subGroup2**  
 the bottom level of buttons. These buttons can only call functions or static methods. No lower levels of buttons can be created
 
-**type**
+**type**  
 A mostly unused feature at this time. By default it is labelled "radioButton". The intention of this button is to override the default buttonGroup creation and set up a form instead of a group of buttons that could be used to create a search box  in the noterButton section instead of a new bootstrap tab. 
 
-**buttons**
+**buttons**  
 buttons is an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_
-Each button object consists of a 
-### name
-The id of the button
-### action
-this is the function called when clicked. 
-## Common actions
 
-**NoterCategory.getLevel2Buttons(\"nameOfSubGroup\")** 
-this function looks to the button json field where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is empty or equal to "". It then creates a div with buttons found in the buttonsArray for that Buttons object.
-**"NoterCategory.getLevel3Buttons(\"nameOfSubGroup\", \"nameOfSubGroup2\")"**
-this function looks to the buttons object where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is equal to "nameOfSubGroup2" It then creates a div with buttons found in the buttonsArray for that Buttons object.
-**copyit()**
-copies the value of response to the clipboard
-**"NewForm.buildForm(\"nameOfForm\", \"nameOfClassWithFunctionCalled\")"**
-This function creates a new bootstrap and builds a form using the form object stored in /javascript/json/forms.json and the form has a button that calls a static method of some sort in the class "nameOfClassWithFunctionCalled". 
+[Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
+ 
+
 ###Overview of Forms.json object
 The Forms.json object is an array of objects named formList. Each form object consists of
 ### name
@@ -180,20 +155,4 @@ This consists of an array of objects with a property_name and property_value whi
    </tr>
 </table>
 
-**Gallery.build(imageList, galleryName, cols=3, id, height = 100, width = 100)**
-This function creates a new tab with a group of images arranged in 3 columns.
-
-**Any Static Method**
-In the sample code, I created a javascript class called macAddressLookup stored in /javascript/classes/ that has the sole purpose of searching a macAddress object for the value of a macAddress to identify the manufacturer of the network card. In this class, there is a static method called buildForm that creates a new bootstrap tab and builds a form with an input box and a button that calls macAddressLookup.lookupMacAddress(). 
-<pre>
-action": "macAddressLookup.buildForm()"
-</pre>
-**classType**
-defines the class of the button for the purposes of css. If copyit() is called, the class must be "copy" or it will not copy the value of response to the clipboard. 
-
-**value**
-the text displayed on top of the button
-
-**response**
-text that is copied to the clipboard
 
