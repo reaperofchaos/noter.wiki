@@ -5,20 +5,28 @@ Consists entirely of buttons that copy text to the clipboard. The Copied text is
 
 All ChatScript buttons are defined in _Responses.json_ stored in _/Javascript/JSON/_. This file is basically just a large array of javascript objects
 Each object consists of a groupName, subGroup, and an array of button objects.
+
 **groupName**
 the first dropdown in the chatScript section on the left. 
+
 **subGroup** 
 the second dropdown that is hidden by default on the right side of the screen. It is made visible after selecting a group option
+
 **buttons**
 Buttons consists of an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_ 
+
 ###Button Objects
 Each button object consists of a name, action, value and response.
+
 **name**
 The id of the button
+
 **action**
 This is the function called when clicked. It is going to be **copyit()** by default which just copies the response field to the clipboard
+
 **value**
 Text displayed on top of the button
+
 **response**
 Text that is copied to the clipboard
 
