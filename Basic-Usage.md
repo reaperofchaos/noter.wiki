@@ -161,7 +161,7 @@ This consists of an array of objects with a property_name and property_value whi
       <td>Chapter 4</td>
       <td>The End</td>
    </tr>
-</trable>
+</table>
 
 Any Static Method
 In the sample code, I created a javascript class called macAddressLookup stored in /javascript/classes/ that has the sole purpose of searching a macAddress object for the value of a macAddress to identify the manufacturer of the network card. In this class, there is a static method called buildForm that creates a new bootstrap tab and builds a form with an input box and a button that calls macAddressLookup.lookupMacAddress(). 
