@@ -22,7 +22,7 @@ the text displayed on top of the button
 text that is copied to the clipboard
 
 To add a new menu in the chatscripts option just add to the response array, by adding a comma before the closing bracket ']'
-<pre>`
+<pre>
 {  
   "groupName": "myNewGroup",  
   "subGroup": "" // left empty if you do not want a subGroup  
@@ -42,4 +42,4 @@ To add a new menu in the chatscripts option just add to the response array, by a
                ... and so on  
             ]  
 }  
-`</pre>
+</pre>
