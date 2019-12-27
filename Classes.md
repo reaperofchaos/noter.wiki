@@ -1,4 +1,4 @@
-![UML Diagram of Noter Classes](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/classUML.png)
+![UML Diagram of Noter Classes](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/classUML.png)
 
 # Classes
 All Javascript classes are stored in the /Javascript/Classes folder. 
