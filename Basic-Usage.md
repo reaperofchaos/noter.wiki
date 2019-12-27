@@ -116,9 +116,40 @@ This function opens google.com in a new chrome tab
 this function opens mozilla.com in a popup window
 
 Table.create_table(variableNameofTableObject)
-This function reads a table object named "variableNameofTableOBject" and creates a new bootstrap tab with a table 
+This function reads a table object named "variableNameofTableObject" and creates a new bootstrap tab with a table 
 All Table objects consist of the following properties
-
+### name
+This is the name of the table and it is stored in the table's id attribute
+### rows
+This consists of an array of objects with a property_name and property_value which are stored in the first and second cell of the table row respectively
+<pre>
+"name": "myTableOfContents"
+"rows": [
+         {
+          "property_name": "Chapter 1",
+          "property_value": "The beginning"
+         },
+         {
+          "property_name": "Chapter 2",
+          "property_value": "The saga continues"
+         },
+         {
+          "property_name": "Chapter 3",
+          "property_value": "The beginning of the end"
+         },
+         {
+          "property_name": "Chapter 4",
+          "property_value": "This is the end"
+         }
+       ]  
+ }
+ </pre>
+ <table>
+<tr><td>Chapter 1</td><td>The Beginning</td></tr>
+</trable>
+  
+         
+</pre>
 
 Any Static Method
 In the sample code, I created a javascript class called macAddressLookup stored in /javascript/classes/ that has the sole purpose of searching a macAddress object for the value of a macAddress to identify the manufacturer of the network card. In this class, there is a static method called buildForm that creates a new bootstrap tab and builds a form with an input box and a button that calls macAddressLookup.lookupMacAddress(). 
