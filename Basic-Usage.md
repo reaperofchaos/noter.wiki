@@ -21,7 +21,7 @@ the text displayed on top of the button
 ### response
 text that is copied to the clipboard
 
-To add a new menu in the chatscripts option just add to the response array, by adding a comma before the closing bracket ']'
+To add a new menu in the chatscripts option just add to the response array(stored in /javascript/json/response.json), by adding a comma and the response object below before the closing bracket ']'
 <pre>
 {  
   "groupName": "myNewGroup",  
