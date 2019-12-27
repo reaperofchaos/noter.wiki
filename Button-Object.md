@@ -24,7 +24,7 @@ Each button object consists of a name, action, value and response.
 * **NoterCategory.getLevel2Buttons(\"nameOfSubGroup\")** 
 
   This function looks to the button json field where the subGroup is equal to "nameOfSubGroup" and the subGroup2 is empty 
-  or equal to "". It then creates a div with buttons found in the buttonsArray for that Buttons object.
+  or equal to **""**. It then creates a div with buttons found in the buttonsArray for that Buttons object.
 
 * **NoterCategory.getLevel3Buttons(\"nameOfSubGroup\", \"nameOfSubGroup2\")**
 
@@ -33,7 +33,7 @@ Each button object consists of a name, action, value and response.
 
 * **copyit()**
 
-copies the value of response to the clipboard
+  copies the value of response to the clipboard
 
 * **NewForm.buildForm(\"nameOfForm\", \"className\")**
 
@@ -55,7 +55,7 @@ copies the value of response to the clipboard
   This function opens mozilla.com in a popup window
 
 * **Table.create_table(variableNameofTableObject)**
-  Creates a table using a table object. Usually stored in a _.json_ file in _/javascript/json/ _folder. 
+  Creates a table using a table object. Usually stored in a _.json_ file in _/javascript/json/_ folder. 
    
    <a href="https://github.com/reaperofchaos/noter/wiki/Table-Object">Table Object Documentation</a>
 
@@ -71,8 +71,9 @@ In the sample code, I created a javascript class called macAddressLookup stored 
 <pre>
 "action": "macAddressLookup.buildForm()"
 </pre>
+
 **classType**
-defines the class of the button for the purposes of css. If copyit() is called, the class must be "copy" or it will not copy the value of response to the clipboard. 
+defines the class of the button for the purposes of css. If **copyit()** is called, the class must be **"copy"** or it will not copy the value of response to the clipboard. There is an event handler in **/javascript/classes/startnoter.js** that listens to all elements with a copy class that is needed to make the copy function work. 
 
 **value**
 the text displayed on top of the button
