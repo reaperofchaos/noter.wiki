@@ -7,12 +7,15 @@ All ChatScript buttons are defined in _Responses.json_ stored in _/Javascript/JS
 Each ChatScript object consists of a groupName, subGroup, and an array of button objects.
 
 **groupName**
+
 the first dropdown in the chatScript section on the left. 
 
 **subGroup** 
+
 the second dropdown that is hidden by default on the right side of the screen. It is made visible after selecting a group option
 
 **buttons**
+
 Buttons consists of an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_ 
 [Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
 
@@ -49,18 +52,23 @@ _Buttons.json_ consists of the buttons array, which consists of an array of obje
 Each object consists of a groupName, subGroup, subGroup2, type, and buttons array. 
 
 **groupName**  
+
 the top level hierarchy of buttons. It is the name displayed next to a radio button that opens up show buttons below it. 
 
 **subGroup**  
+
 the second level of buttons. It consists of buttons that can either open up to the lowest level of hierarchy or call any function or static method
 
 **subGroup2**  
+
 the bottom level of buttons. These buttons can only call functions or static methods. No lower levels of buttons can be created
 
 **type**  
+
 A mostly unused feature at this time. By default it is labelled "radioButton". The intention of this button is to override the default buttonGroup creation and set up a form instead of a group of buttons that could be used to create a search box  in the noterButton section instead of a new bootstrap tab. 
 
 **buttons**  
+
 buttons is an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_
 
 [Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
