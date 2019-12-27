@@ -1,21 +1,23 @@
 
-###Button Objects
+### Button Objects
 Each button object consists of a name, action, value and response.
 
-**name**
+* **name**
 The id of the button
 
-**action**
+* **action**
 This is the function called when clicked. On the chatScripts.json file, the default action is copyit(). 
 
-**value**
+* **value**
 Text displayed on top of the button
 
-**response**
+* **response**
 Text that is copied to the clipboard
 
 
 ## Common actions
+
+***
 
 **NoterCategory.getLevel2Buttons(\"nameOfSubGroup\")** 
 
@@ -29,13 +31,14 @@ this function looks to the buttons object where the subGroup is equal to "nameOf
 
 copies the value of response to the clipboard
 
-**"NewForm.buildForm(\"nameOfForm\", \"nameOfClassWithFunctionCalled\")"**
+**"NewForm.buildForm(\"nameOfForm\", \"className\")"**
 
-This function creates a new bootstrap and builds a form using the form object stored in /javascript/json/forms.json and the form has a button that calls a static method of some sort in the class "nameOfClassWithFunctionCalled". 
+This function creates a new bootstrap tab and builds a form using the form object stored in _/javascript/json/forms.json_ and the form has a button that calls a static method in a class.
+<a href="https://github.com/reaperofchaos/noter/wiki/Forms-Object">Form Object Documentation</a> 
 
 **"Email.buildForm(\"MissedFirstContactEmailForm\", \"DDCM\")",**
-A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a copyit function. One response is the body of the email that copied. The second copy button copies the subject line of the email.
-All email forms are defined in the file emails.json stored in /javascript/json/.
+A very similar function to the NewForm.buildForm function, but unlike newForm, it creates two buttons that call a **copyit **function. One response is the body of the email that copied. The second copy button copies the subject line of the email.
+All email forms are defined in the file _emails.json_ stored in _/javascript/json/_.
 
 **"MiscTools.openTab(&quot;https://google.com/cm&quot;)" **
 This function opens google.com in a new chrome tab
@@ -44,6 +47,8 @@ This function opens google.com in a new chrome tab
 this function opens mozilla.com in a popup window
 
 **Table.create_table(variableNameofTableObject)**
+Creates a table using a table object. Usually stored in a _.json_ file in _/javascript/json/ _folder. 
+<a href="https://github.com/reaperofchaos/noter/wiki/Table-Object">Table Object Documentation</a>
 
 **Gallery.build(imageList, galleryName, cols=3, id, height = 100, width = 100)**
 
