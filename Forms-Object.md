@@ -1,8 +1,12 @@
-###Overview of Forms.json object
+### Overview of Forms.json object
 The Forms.json object is an array of objects named _formList_. Each form object consists of
-### name
+
+**name**
+
 This is the name of the form and what is searched for using **NewForm.createForm("formName", "onClickFunctionClass")**
-### variables
+
+**variables**
+
 These are the building blocks of the form stored in brackets like an array. Every variable is found in the formVariables.js file stored under /javascript/. Each formVariable returns a string of html code that can be easily inserted into the form. By default all form elements have line breaks after a certain number of columns defined in colCount. However, this behavior can be overriden by including multiple brackets
 <pre>
 "variables": [[button1, button2], [button3], [button4, button5]],
@@ -22,9 +26,15 @@ not
 <pre>
 "functionName": "upsTracking()"
 </pre>
-### displayName
+
+**displayName**
+
 This is the name of the form listed above the preview field of the form. 
-### colTotal
+
+**colTotal**
+
 number of buttons before  a new line break is inserted
-### preview
+
+**preview**
+
 boolean value (true or false) that determines if the preview field should be displayed or not
