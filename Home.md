@@ -1,7 +1,7 @@
 ## Overview
 The noter is a front end application that organizes buttons that can be used to copy to the clipboard, stores links, and provides means of displaying and searching information stored in json objects.
 
-
+![Noter Example](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/NoterExample.jpg)
 ## Future Goals: 
 * make use of HTML5 APIs such as IndexDB to allow data to persist between closing tabs and windows
 * make use of javascript functions to load and write stored objects to text files
