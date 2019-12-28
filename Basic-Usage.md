@@ -7,13 +7,14 @@ The Noter makes use of the Bootstrap 4 and JQuery(strictly for Bootstrap) librar
 All classes needed to create the Noter are stored in the _/javascript/classes/_ folder. I have listed the required classes in the above diagram.
 The _/javascript/json/_ folder stores json files that can be used to edit the various buttons, and forms in the Noter. 
 
-#Layout
+# Layout
 The Noter consists of two sections. a Chat Scripts section at the top. This section consists of a drop down that can change the buttons displayed. It also has a hidden sub group dropdown that is made visible when certain drop downs are selected. Then below the dropdown are a variety of buttons that are designed to copy text to the noter. The buttons and dropdowns that are available in this section can be edited using the _response.json_ file in  _/javascript/json/_ folder. 
 
 The second section is the Noter Buttons section below. This section consists of a series of radio buttons that will then create various groups of buttons that can copy text, create bootstrap tabs, open windows or call just about any static method that is defined in a JavaScript class. The buttons in this section can be edited using the _buttons.json_ file in 
 _/javascript/json/_ folder.
 
 ## ChatScripts
+![Chat Scripts Section](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/ChatScripts.png)
 Consists entirely of buttons that copy text to the clipboard. The Copied text is shown below the ChatScripts Section in the preview pain
 
 All ChatScript buttons are defined in _Responses.json_ stored in _/Javascript/JSON/_. This file is basically just a large array of javascript objects
@@ -59,6 +60,7 @@ To add a new menu in the chatscripts option just add to the response array(store
 ***
 
 ## Noter Buttons
+![Noter Buttons Section](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/noterButtons.png)
 These are multi-purpose buttons that are defined in the _buttons.json_ file stored in _/javascript/json/_. Unlike the chatScripts buttons, these do not have to be buttons designed to copy text to the clipboard. They can create a form or table in a new bootstrap tab or open a web page in a new browser tab or pop up window. 
 
 _Buttons.json_ consists of the buttons array, which consists of an array of objects similar to the _response.json_
