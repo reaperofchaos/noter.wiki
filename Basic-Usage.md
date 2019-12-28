@@ -1,9 +1,17 @@
 
-#Folder Structure
+# Folder Structure
 ![Folder Structure](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/noterFolderStructure.png)
 
+The Noter is loaded by clicking on the Noter.html file. This file provides the layout of divs for various elements that can be added to it. These div elements are populated using the startNoter.js file stored in the /javascript/classes/ folder. This folder calls the necessary classes on load to build the various elements and creates the event listeners needed for various elements like the copy buttons. 
+The Noter makes use of the Bootstrap 4 and JQuery(strictly for Bootstrap) libraries. 
+All classes needed to create the Noter are stored in the _/javascript/classes/_ folder. I have listed the required classes in the above diagram.
+The _/javascript/json/_ folder stores json files that can be used to edit the various buttons, and forms in the Noter. 
+
 #Layout
-The Noter consists of two sections. The ChatScripts section at the top and the Noter Buttons section
+The Noter consists of two sections. a Chat Scripts section at the top. This section consists of a drop down that can change the buttons displayed. It also has a hidden sub group dropdown that is made visible when certain drop downs are selected. Then below the dropdown are a variety of buttons that are designed to copy text to the noter. The buttons and dropdowns that are available in this section can be edited using the _response.json_ file in  _/javascript/json/_ folder. 
+
+The second section is the Noter Buttons section below. This section consists of a series of radio buttons that will then create various groups of buttons that can copy text, create bootstrap tabs, open windows or call just about any static method that is defined in a JavaScript class. The buttons in this section can be edited using the _buttons.json_ file in 
+_/javascript/json/_ folder.
 
 ## ChatScripts
 Consists entirely of buttons that copy text to the clipboard. The Copied text is shown below the ChatScripts Section in the preview pain
