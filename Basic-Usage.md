@@ -1,6 +1,11 @@
+
+#Folder Structure
+![Folder Structure](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/noterFolderStructure.png)
+
+#Layout
 The Noter consists of two sections. The ChatScripts section at the top and the Noter Buttons section
 
-# ChatScripts
+## ChatScripts
 Consists entirely of buttons that copy text to the clipboard. The Copied text is shown below the ChatScripts Section in the preview pain
 
 All ChatScript buttons are defined in _Responses.json_ stored in _/Javascript/JSON/_. This file is basically just a large array of javascript objects
@@ -45,7 +50,7 @@ To add a new menu in the chatscripts option just add to the response array(store
 
 ***
 
-# Noter Buttons
+## Noter Buttons
 These are multi-purpose buttons that are defined in the _buttons.json_ file stored in _/javascript/json/_. Unlike the chatScripts buttons, these do not have to be buttons designed to copy text to the clipboard. They can create a form or table in a new bootstrap tab or open a web page in a new browser tab or pop up window. 
 
 _Buttons.json_ consists of the buttons array, which consists of an array of objects similar to the _response.json_
