@@ -1,5 +1,6 @@
 # Gallery Object
 ![Gallery UML](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/Gallery.png)
+
 A Gallery object is just a table of Image objects with additional column count (colNo) and html id (id) properties.
 
 # Gallery Methods
