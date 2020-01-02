@@ -197,3 +197,6 @@ var foxes = {
     </table>
 </div>
 ```
+**Resulting Gallery**
+
+![Gallery Object Example](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/gallery_GalleryObject1.png)
