@@ -19,7 +19,7 @@ creates a form with 2 buttons followed by a line with one button followed by ano
 "variables": [button1,button2, button3, button4, button5],
 "colTotal": 1
 </pre>
-### functionName
+**functionName**
 This is the name of the function without any parameters stored in the class called as the second parameter of the buildForm object. It cannot contain any parentheses or parameters
 <pre>
 "functionName": "upsTracking"
