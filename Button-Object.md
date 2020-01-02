@@ -105,7 +105,7 @@ var response = [{
 
 ```<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)"> Hello</button>```
 
-**Resulting Noter Button**
+**Resulting ChatScript Button**
 
 ![Response Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/response_ButtonObject1.png)
 
@@ -130,12 +130,15 @@ var response = [{
         ..and other button groups
      ]
 </pre>
-**Resulting Noter Button**
-
-![Buttons Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/buttons_ButtonObject1.png)
 
 **Resulting HTML**
 ```
 <button name="l2Example1" class="tablinks" onclick="NoterCategory.getLevel3Buttons(&quot;l1Example1&quot;, &quot;l2Example1&quot;)">l2Example1</button>
 ```
+
+**Resulting Noter Button**
+
+![Buttons Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/buttons_ButtonObject1.png)
+
+
 
