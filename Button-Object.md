@@ -135,5 +135,7 @@ var response = [{
 ![Buttons Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/buttons_ButtonObject1.png)
 
 **Resulting HTML**
-```<button name="l1Example1" class="tablinks" onclick="NoterCategory.getLevel2Buttons(&quot;l1Example1&quot;)">Level 1 Example 1</button>```
+```
+<button name="l2Example1" class="tablinks" onclick="NoterCategory.getLevel3Buttons(&quot;l1Example1&quot;, &quot;l2Example1&quot;)">l2Example1</button>
+```
 
