@@ -80,6 +80,7 @@ the text displayed on top of the button
 
 **response**
 The text that is copied to the clipboard
+
 **Example Response JSON**
 <pre>
 {
@@ -96,8 +97,9 @@ The text that is copied to the clipboard
                        ]
 }
 </pre>
+
 **Resulting HTML**
 
-<code>
-<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)">Hello</button>
-</code>
+<pre>
+`<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)">Hello</button>`
+</pre>
