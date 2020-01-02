@@ -109,3 +109,31 @@ var response = [{
 
 ![Response Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/response_ButtonObject1.png)
 
+**Example Button Object in buttons.json**
+
+<pre>
+  var buttons = [{
+		"groupName": "Notes",
+		"subGroup": "l1Example1",
+		"subGroup2": "",
+		"type": "radioButton",
+		"buttons": [{
+				"name": "l2Example1",
+				"action": "NoterCategory.getLevel3Buttons(\"l1Example1\", \"l2Example1\")",
+				"classType": "tablinks",
+				"value": "l2Example1",
+				"response": ""
+			},
+                        ... And so on
+                       ]
+     },
+        ..and other button groups
+     ]
+</pre>
+**Resulting Noter Button**
+
+![Buttons Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/buttons_ButtonObject1.png)
+
+**Resulting HTML**
+```<button name="l1Example1" class="tablinks" onclick="NoterCategory.getLevel2Buttons(&quot;l1Example1&quot;)">Level 1 Example 1</button>```
+
