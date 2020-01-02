@@ -58,15 +58,25 @@ var formList = [{
 
 **Resulting HTML**
 
-```<form><table class="table borderless"><tbody><tr><td><label for="fixWS_2">Fix white Space: </label>
-				<input type="text" id="fixWS_2" name="fixWS">	<br>
-				<label for="removeChar_2">Also Remove This: </label>
-				<select name="removeChar" class="removeCharClass_2" id="removeChar_2">
-				  <option id=":">:</option>
-				  <option id=":">:</option>
-				  <option id="_">_</option>
-				  <option id="-">-</option>
-				</select></td></tr></tbody></table><input class="copy" id="formCreate" type="button" value="Create" onclick="Tools.removeWhiteSpace(2)"></form>
+```<form>
+     <table class="table borderless">
+       <tbody>
+          <tr>
+            <td><label for="fixWS_2">Fix white Space: </label>
+	        <input type="text" id="fixWS_2" name="fixWS">	<br>
+		<label for="removeChar_2">Also Remove This: </label>
+		<select name="removeChar" class="removeCharClass_2" id="removeChar_2">
+		      <option id=":">:</option>
+		      <option id=":">:</option>
+	              <option id="_">_</option>
+		      <option id="-">-</option>
+		</select>
+           </td>
+         </tr>
+       </tbody>
+     </table>
+     <input class="copy" id="formCreate" type="button" value="Create" onclick="Tools.removeWhiteSpace(2)">
+   </form>
 ```
 
 **Resulting Form**
