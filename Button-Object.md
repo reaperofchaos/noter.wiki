@@ -80,7 +80,8 @@ the text displayed on top of the button
 
 **response**
 The text that is copied to the clipboard
-*Button Usage*
+
+# Button Usage
 **Example Button Object in response.json**
 <pre>
 var response = [{
