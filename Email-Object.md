@@ -41,43 +41,65 @@ number of buttons before  a new line break is inserted
 
 boolean value (true or false) that determines if the preview field should be displayed or not
 
+**subject**
+
+A string that will be copied in a second preview field that is intended to provide text to be copied into an emails subject field
+
 # Basic Usage
 
 **Example Email found in emails.json**
 
 <pre>
-var formList = [{
-		"name": "removeWhiteSpaceForm",
-		"variables": ["frmNoSpace"],
-		"functionName": "removeWhiteSpace",
-		"displayName": "Remove White Space",
-		"colTotal": "1"
-	},	
+var emailList = [
+	{
+		"name": "helloEmailForm",
+		"variables": [
+			"frmRecipienetName",
+			"frmSenderName",
+		],
+		"functionName": "helloEmail",
+		"displayName": "Greeting Email",
+		"colTotal": "1",
+		"preview":true,
+		"subject": "Greetings"
+	}
 ];
 </pre>
 
 **Resulting HTML**
 
 ``` 
-   <form>
-     <table class="table borderless">
-       <tbody>
-          <tr>
-            <td><label for="fixWS_2">Fix white Space: </label>
-	        <input type="text" id="fixWS_2" name="fixWS">	<br>
-		<label for="removeChar_2">Also Remove This: </label>
-		<select name="removeChar" class="removeCharClass_2" id="removeChar_2">
-		      <option id=":">:</option>
-		      <option id=":">:</option>
-	              <option id="_">_</option>
-		      <option id="-">-</option>
-		</select>
-           </td>
-         </tr>
-       </tbody>
-     </table>
-     <input class="copy" id="formCreate" type="button" value="Create" onclick="Tools.removeWhiteSpace(2)">
-   </form>
+<div class="tab-pane active" id="helloEmail_form" name="2">
+    <form name="helloEmailForm" action="SampleEmails.helloEmail(2).php">
+        <table class="table borderless">
+            <tbody>
+                <tr>
+                    <td>
+                        <label for="recipientName_2">Recipient: </label>
+                        <input type="text" id="recipientName_2" name="toName">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="senderName_2">Sender: </label>
+                        <input type="text" id="senderName_2" name="sender">
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <input class="copy" id="formCreate" type="button" value="Create" onclick="SampleEmails.helloEmail(2)">
+    </form>
+    <br>
+    <br>
+    <p id="templateName_2" class="templateName">Greeting Email</p>
+    <p id="Preview_2" class="Preview"></p>
+    <input class="copy" value="Create Subject Line" id="subjectCreate_2" type="button" onclick="copyit(&quot;Greetings&quot;, &quot;subject&quot;, destination = &quot;subject2&quot;)">
+    <br>
+    <br>
+    <p id="templateName_subject2" class="templateName">Greeting Email</p>
+    <p id="Preview_subject2" class="Preview"></p>
+</div>
 ```
 
 **Resulting Form**
