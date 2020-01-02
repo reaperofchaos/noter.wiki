@@ -103,4 +103,4 @@ var emailList = [
 ```
 
 **Resulting Form**
-![Form Object Example](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/forms_NewFormObject1.png)
+![Email Object Example](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/email_EmailObject1.png)
