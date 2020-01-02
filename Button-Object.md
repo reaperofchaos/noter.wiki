@@ -83,7 +83,7 @@ The text that is copied to the clipboard
 *Button Usage*
 **Example Button Object in response.json**
 <pre>
-{
+var response = [{
 		"groupName": "General",
 		"subGroup": "",
 		"buttons": [{
@@ -93,10 +93,14 @@ The text that is copied to the clipboard
 				"value": "Hello",
 				"response": "Hello, how can I help you today?"
 			},
-                        .. and so
+                        .. and so on
                        ]
-}
+},
+ .. and so on
+]
 </pre>
+
+![Response Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/response_ButtonObject1.png)
 
 **Resulting HTML**
 
