@@ -80,3 +80,23 @@ the text displayed on top of the button
 
 **response**
 The text that is copied to the clipboard
+**Example Response JSON**
+<pre>
+{
+		"groupName": "General",
+		"subGroup": "",
+		"buttons": [{
+				"name": "hello",
+				"action": "copyit()",
+				"classType": "copy",
+				"value": "Hello",
+				"response": "Hello, how can I help you today?"
+			},
+                        .. and so
+                       ]
+}
+</pre>
+**Resulting HTML**
+<pre>
+<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)">Hello</button>
+</pre>
