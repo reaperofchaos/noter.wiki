@@ -1,7 +1,7 @@
 ### Overview of Emails.json object
 The Emails.json object is an array of objects named _emailList _. Each form object consists of
 
-![Email UML](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/Email.class.js)
+![Email UML](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/Email.png)
 
 **name**
 
