@@ -70,4 +70,4 @@ var formList = [{
 ```
 
 **Resulting Form**
-![https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/forms_NewFormObject1.png](Form Object)
+![Form Object Example](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/forms_NewFormObject1.png)
