@@ -59,6 +59,35 @@ To add a new menu in the chatscripts option just add to the response array(store
 
 ***
 
+# ChatButton Usage
+**Example Button Object in response.json**
+<pre>
+var response = [{
+		"groupName": "General",
+		"subGroup": "",
+		"buttons": [{
+				"name": "hello",
+				"action": "copyit()",
+				"classType": "copy",
+				"value": "Hello",
+				"response": "Hello, how can I help you today?"
+			},
+                        .. and so on
+                       ]
+},
+ .. and so on
+]
+</pre>
+
+**Resulting HTML**
+
+```<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)"> Hello</button>```
+
+**Resulting ChatButton Button**
+
+![Response Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/response_ButtonObject1.png)
+
+
 ## Noter Buttons
 ![Noter Buttons Section](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/noterButtons.png)
 These are multi-purpose buttons that are defined in the _buttons.json_ file stored in _/javascript/json/_. Unlike the chatScripts buttons, these do not have to be buttons designed to copy text to the clipboard. They can create a form or table in a new bootstrap tab or open a web page in a new browser tab or pop up window. 
@@ -84,7 +113,37 @@ A mostly unused feature at this time. By default it is labelled "radioButton". T
 
 **buttons**  
 
-buttons is an array of button objects and are arranged in rows of three. This behavior is defined in the _chatScripts.class.js_
+buttons is an array of button objects and are arranged in rows of three. 
 
 [Buttons Object](https://github.com/reaperofchaos/noter/wiki/Button-Object)
- 
+
+
+**Example Button Object in buttons.json**
+
+<pre>
+  var buttons = [{
+		"groupName": "Notes",
+		"subGroup": "l1Example1",
+		"subGroup2": "",
+		"type": "radioButton",
+		"buttons": [{
+				"name": "l2Example1",
+				"action": "NoterCategory.getLevel3Buttons(\"l1Example1\", \"l2Example1\")",
+				"classType": "tablinks",
+				"value": "l2Example1",
+				"response": ""
+			},
+                        ... And so on
+                       ]
+     },
+        ..and other button groups
+     ]
+</pre>
+
+**Resulting Noter Button**
+
+![Buttons Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/buttons_ButtonObject1.png)
+
+**Resulting HTML**
+
+```<button name="l1Example1" class="tablinks" onclick="NoterCategory.getLevel2Buttons(&quot;l1Example1&quot;)">Level 1 Example 1</button>```
