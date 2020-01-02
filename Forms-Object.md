@@ -40,3 +40,34 @@ number of buttons before  a new line break is inserted
 **preview**
 
 boolean value (true or false) that determines if the preview field should be displayed or not
+
+# Basic Usage
+
+**Example Form found in forms.json**
+
+<pre>
+var formList = [{
+		"name": "removeWhiteSpaceForm",
+		"variables": ["frmNoSpace"],
+		"functionName": "removeWhiteSpace",
+		"displayName": "Remove White Space",
+		"colTotal": "1"
+	},	
+];
+</pre>
+
+**Resulting HTML**
+
+```<form><table class="table borderless"><tbody><tr><td><label for="fixWS_2">Fix white Space: </label>
+				<input type="text" id="fixWS_2" name="fixWS">	<br>
+				<label for="removeChar_2">Also Remove This: </label>
+				<select name="removeChar" class="removeCharClass_2" id="removeChar_2">
+				  <option id=":">:</option>
+				  <option id=":">:</option>
+				  <option id="_">_</option>
+				  <option id="-">-</option>
+				</select></td></tr></tbody></table><input class="copy" id="formCreate" type="button" value="Create" onclick="Tools.removeWhiteSpace(2)"></form>
+```
+
+**Resulting Form**
+![Form Object](Form Object)
