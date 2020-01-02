@@ -100,7 +100,5 @@ The text that is copied to the clipboard
 
 **Resulting HTML**
 
-```<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)">
-     Hello
-    </button>```
+```<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)"> Hello</button>```
 
