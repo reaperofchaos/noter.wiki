@@ -100,9 +100,11 @@ var response = [{
 ]
 </pre>
 
-![Response Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/response_ButtonObject1.png)
-
 **Resulting HTML**
 
 ```<button name="hello" class="copy" onclick="copyit(&quot;Hello, how can I help you today?&quot;, &quot;Hello&quot;, 1)"> Hello</button>```
+
+**Resulting Noter Button**
+
+![Response Button Object](https://github.com/reaperofchaos/noter/blob/master/javascript/classes/UML/response_ButtonObject1.png)
 
