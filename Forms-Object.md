@@ -58,7 +58,7 @@ var formList = [{
 
 **Resulting HTML**
 
-```<form>
+``` <form>
      <table class="table borderless">
        <tbody>
           <tr>
