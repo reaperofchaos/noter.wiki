@@ -21,7 +21,7 @@ All Javascript classes are stored in the /Javascript/Classes folder.
 ## TabButton
 ## Table
 [Table Class](https://github.com/reaperofchaos/noter/wiki/Table-Object)
-#Examples of Supplementary Classes
+# Examples of Supplementary Classes
 ## Tools
 ## macAddressLookup
 
